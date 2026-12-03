@@ -1,9 +1,7 @@
 # quant_pairs_trading_zscore
 # Exported from Fincept Notebook (cells marked with "# %%")
 
-# %% [markdown]
-# # 📘 Fincept Notebook — Pairs Trading: Spread Z-Score
-#
+# %% [markdown]#
 # **Quant · Hard · ~32 min · pandas + numpy**
 #
 # Pairs trading is the classic market-neutral, mean-reversion strategy. The idea: find two assets that move together (driven by a shared factor), trade the *spread* between them rather than either one outright, and bet that the spread reverts to its average. When the spread stretches too far from its mean we fade it — short the rich leg, long the cheap leg — and close when it snaps back. Because we hold offsetting long/short legs, the strategy is largely immune to the overall market direction.
