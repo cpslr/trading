@@ -240,6 +240,6 @@ print(sig.tail(10).round(4).to_string())
 
 # %% [markdown]
 # ---
-# *— Fincept Notebook · part of Fincept Terminal. Edit any cell and press Ctrl+Enter to run.*
+
 #
 
