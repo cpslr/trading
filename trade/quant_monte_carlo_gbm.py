@@ -2,7 +2,7 @@
 # Exported from Fincept Notebook (cells marked with "# %%")
 
 # %% [markdown]
-# # 📘 Fincept Notebook — Monte Carlo Price Simulation
+
 #
 # **Quant · Intermediate · ~22 min · pandas + numpy**
 #
