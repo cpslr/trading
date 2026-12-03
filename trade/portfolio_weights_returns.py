@@ -2,7 +2,7 @@
 # Exported from Fincept Notebook (cells marked with "# %%")
 
 # %% [markdown]
-# # 📘 Fincept Notebook — Portfolio Weights & Returns
+# # 
 #
 # **Portfolio · Beginner · ~12 min · Standard library only**
 #
