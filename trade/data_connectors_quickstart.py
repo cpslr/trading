@@ -262,5 +262,5 @@ keyless
 # - Save a key (for example FRED) in **Settings > Credentials**, then re-run section 9 without the `os.environ.pop` line.
 #
 # ---
-# *— Fincept Notebook · part of Fincept Terminal. Edit any cell and press Ctrl+Enter to run.*
+
 
