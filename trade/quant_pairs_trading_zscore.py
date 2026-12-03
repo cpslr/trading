@@ -1,5 +1,5 @@
 # quant_pairs_trading_zscore
-# Exported from Fincept Notebook (cells marked with "# %%")
+
 
 # %% [markdown]#
 # **Quant · Hard · ~32 min · pandas + numpy**
