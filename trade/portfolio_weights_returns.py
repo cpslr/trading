@@ -138,6 +138,6 @@ print("use the proceeds to top up the under-weight holdings, and weights return 
 
 # %% [markdown]
 # ---
-# *— Fincept Notebook · part of Fincept Terminal. Edit any cell and press Ctrl+Enter to run.*
+#
 #
 
