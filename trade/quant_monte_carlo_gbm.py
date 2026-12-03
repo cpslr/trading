@@ -1,5 +1,5 @@
 # quant_monte_carlo_gbm
-# Exported from Fincept Notebook (cells marked with "# %%")
+
 
 # %% [markdown]
 
@@ -259,6 +259,6 @@ print(f"in the worst 5% of years the average loss is {cvar95*100:.1f}%.")
 
 # %% [markdown]
 # ---
-# *— Fincept Notebook · part of Fincept Terminal. Edit any cell and press Ctrl+Enter to run.*
+
 #
 
