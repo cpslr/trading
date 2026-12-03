@@ -1,0 +1,112 @@
+# ============================================================
+# AI Crypto Trading Agent — Configuration
+# ============================================================
+
+exchange:
+  name: "binance"          # binance, bybit, kucoin
+  api_key: ""              # Set via environment variable BINANCE_API_KEY
+  secret: ""               # Set via environment variable BINANCE_SECRET_KEY
+  sandbox: true            # Use testnet/false for live trading
+
+agent:
+  name: "CryptoAI-Agent"
+  log_level: "INFO"
+
+symbols:
+  - BTC/USDT
+  - ETH/USDT
+  - SOL/USDT
+  - BNB/USDT
+
+timeframes:
+  short: "5m"
+  medium: "1h"
+  long: "4h"
+
+# Technical analysis settings
+analysis:
+  rsi_period: 14
+  macd:
+    fast: 12
+    slow: 26
+    signal: 9
+  bollinger:
+    period: 20
+    std_dev: 2.0
+  ema_fast: 9
+  ema_slow: 21
+  volume_sma: 20
+
+# Machine learning settings
+ml:
+  enabled: true
+  model_type: "lgbm"      # lgbm, xgboost, linear
+  lookback_days: 60
+  features:
+    - rsi
+    - macd
+    - bollinger_bands
+    - ema_crossover
+    - volume_ratio
+    - atr
+    - momentum_1h
+    - momentum_4h
+    - volatility_24h
+    - order_book_imbalance
+  train_test_split: 0.8
+  retrain_interval_hours: 6
+
+# Signal generation settings
+signals:
+  min_confidence: 0.6
+  vote_threshold: 3         # Minimum signals to agree before action
+  max_signals_per_tick: 5
+  signal_weights:
+    rsi: 0.2
+    macd: 0.2
+    bollinger: 0.15
+    ema_crossover: 0.15
+    volume: 0.1
+    ml_prediction: 0.2
+
+# Risk management settings
+risk:
+  max_position_pct: 0.10       # Max % of portfolio per position
+  max_total_exposure: 0.50     # Max total portfolio exposure
+  max_drawdown_pct: 0.15       # Stop trading if drawdown exceeds this
+  stop_loss_pct: 0.03          # Default stop loss percentage
+  take_profit_pct: 0.06        # Default take profit percentage
+  trailing_stop_pct: 0.02      # Trailing stop distance
+  max_open_positions: 5
+  min_confidence_for_entry: 0.65
+  risk_reward_ratio: 2.0
+  position_sizing: "Kelly"     # Kelly, fixed, equal_weight
+
+# Execution settings
+execution:
+  order_type: "limit"          # limit, market
+  slippage_tolerance: 0.001
+  max_slippage_bps: 10         # Max slippage in basis points
+  retry_count: 3
+  retry_delay_sec: 2
+  post_only: true
+
+# Portfolio tracking
+portfolio:
+  initial_balance: 10000       # Starting balance in USDT
+  rebalance_frequency: "daily"
+  performance_metrics: true
+
+# Monitoring
+monitoring:
+  heartbeat_interval_sec: 60
+  alert_on_trade: true
+  log_trades_to_file: true
+  trade_log_path: "logs/trades.log"
+
+# Backtesting (if you run historical analysis)
+backtest:
+  start_date: "2025-01-01"
+  end_date: "2026-12-31"
+  initial_capital: 10000
+  commission_rate: 0.001
